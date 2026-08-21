@@ -4,6 +4,11 @@ An Honours thesis investigating whether GitHub activity can provide useful evide
 
 This research was completed at the **University of British Columbia Okanagan** and analyzes GitHub activity from the 2024–2025 Software Engineering Capstone cohort.
 
+## Research Materials
+
+* [Thesis Paper](./thesis.pdf)
+* [Thesis Presentation](https://pitch.com/v/assessing-individual-contributions-in-the-capstone-software-engineering-class-using-github-metrics-q7y9at/2becb9d0-515d-4feb-b649-846379adb9d6)
+
 ## Research Question
 
 Team-based software projects are typically graded as a group, but individual contribution can vary significantly within the same team.
@@ -76,11 +81,6 @@ GitHub activity does not capture every form of contribution. Activities such as 
 However, the results suggest that GitHub metrics can provide a useful supplementary signal for evaluating relative student contribution, particularly in large team-based software engineering courses.
 
 Such metrics could help teaching staff identify students or teams that may require closer review while keeping instructor and peer evaluation as the primary assessment methods.
-
-## Research Materials
-
-* [Thesis Paper](./thesis.pdf)
-* [Thesis Presentation](https://pitch.com/v/assessing-individual-contributions-in-the-capstone-software-engineering-class-using-github-metrics-q7y9at/2becb9d0-515d-4feb-b649-846379adb9d6)
 
 ## Repository Scope
 
