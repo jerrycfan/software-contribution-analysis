@@ -1,8 +1,8 @@
 # Assessing Individual Contributions Using GitHub Metrics
 
-An Honours thesis investigating whether GitHub activity can provide useful evidence for evaluating individual contributions in team-based software engineering projects.
+**Undergraduate Honours Thesis in Computer Science · University of British Columbia Okanagan**
 
-This research was completed at the **University of British Columbia Okanagan** and analyzes GitHub activity from the 2024–2025 Software Engineering Capstone cohort.
+This research investigates whether GitHub activity can provide useful evidence for evaluating individual contributions in team-based software engineering projects.
 
 ## Research Materials
 
